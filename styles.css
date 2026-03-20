@@ -103,16 +103,18 @@ h2 {
 
 .left-right .image {
     background-color: transparent;
+    max-width: 45%;
+    height: auto;
+    flex-shrink: 1;
+    align-self: center;
 }
 
-.left-right .left img {
-    width: 100%;
-    max-width: 400px;
-}
-
+.left-right .left img,
 .left-right .right img {
     width: 100%;
     max-width: 400px;
+    height: auto;
+    align-self: center;
 }
 
 .reflection {
